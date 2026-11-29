@@ -6,3 +6,4 @@ build2.bat
 *.txt
 *.s
 *.hex
+ignore/
