@@ -18,12 +18,12 @@ int main() {
     vec2 pos = {SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2};
     vec2 vel = {2, 2};
 
-    rv_soc_draw_rectangle(ST7735_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
-    unsigned current_color = ST7735_RED;
+    rv_soc_draw_rectangle(BGR565_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
+    unsigned current_color = BGR565_RED;
     int i;
     for (;;) {
         rv_soc_draw_rectangle(
-            ST7735_BLACK,
+            BGR565_BLACK,
             pos.x - RADIUS,
             pos.y - RADIUS,
             RADIUS * 2 + 1,

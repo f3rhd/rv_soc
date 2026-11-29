@@ -7,8 +7,8 @@
 #define GRID_W (SCREEN_WIDTH / CELL_SIZE)   // 32
 #define GRID_H (SCREEN_HEIGHT / CELL_SIZE)  // 40
 
-#define ALIVE_COLOR ST7735_GREEN
-#define DEAD_COLOR  ST7735_BLACK
+#define ALIVE_COLOR BGR565_GREEN
+#define DEAD_COLOR  BGR565_BLACK
 #define EXTINCTION_THRESHOLD 50
 
 void delay(unsigned dly_amount) {
@@ -70,7 +70,7 @@ int main() {
     int x, y;
     unsigned generation = 0;
 
-    rv_soc_draw_rectangle(ST7735_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
+    rv_soc_draw_rectangle(BGR565_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
     seed_grid(cur, &seed);
 
     for (;;) {

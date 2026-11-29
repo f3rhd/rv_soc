@@ -16,10 +16,10 @@
 #define PIN_LEFT 9
 #define PIN_RIGHT 8
 
-#define COLOR_BG ST7735_BLACK
-#define COLOR_SNAKE ST7735_GREEN
-#define COLOR_HEAD ST7735_WHITE
-#define COLOR_FOOD ST7735_RED
+#define COLOR_BG BGR565_BLACK
+#define COLOR_SNAKE BGR565_GREEN
+#define COLOR_HEAD BGR565_WHITE
+#define COLOR_FOOD BGR565_RED
 
 #define WRAPAROUND_WALLS 1
 
@@ -194,7 +194,7 @@ restart:;
     }
 
     for (i = 0; i < 6; i++) {
-        rv_soc_draw_rectangle(ST7735_RED, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
+        rv_soc_draw_rectangle(BGR565_RED, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
         delay(150000);
         rv_soc_draw_rectangle(COLOR_BG, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
         delay(150000);

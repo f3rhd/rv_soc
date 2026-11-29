@@ -11,8 +11,8 @@
 #define TURN_SPEED 0.045f
 #define COLLIDE_RADIUS 0.20f
 
-#define COLOR_CEIL ST7735_BLUE
-#define COLOR_FLOOR ST7735_BLACK
+#define COLOR_CEIL BGR565_BLUE
+#define COLOR_FLOOR BGR565_BLACK
 
 #define PI 3.14159265f
 #define TWO_PI 6.28318530f
@@ -61,11 +61,11 @@ static const unsigned char MAP[MAP_H][MAP_W] = {
     {1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1},
 };
 
-static const unsigned WALL_COLOR[3] = {ST7735_BLACK, ST7735_RED, ST7735_GREEN};
+static const unsigned WALL_COLOR[3] = {BGR565_BLACK, BGR565_RED, BGR565_GREEN};
 static const unsigned WALL_COLOR_DARK[3] = {
-    ST7735_BLACK,
-    ST7735_MAGENTA,
-    ST7735_CYAN
+    BGR565_BLACK,
+    BGR565_MAGENTA,
+    BGR565_CYAN
 };
 
 static float g_pos_x;

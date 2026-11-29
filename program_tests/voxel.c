@@ -150,8 +150,8 @@ unsigned rand_next(unsigned *state) {
 
 // ---- colour ----
 
-// The panel's colour macros tell us the pixel format: ST7735_RED is
-// 0x001F (low 5 bits) and ST7735_BLUE is 0xF800 (high 5 bits), so this is
+// The panel's colour macros tell us the pixel format: BGR565_RED is
+// 0x001F (low 5 bits) and BGR565_BLUE is 0xF800 (high 5 bits), so this is
 // BGR565 with the 16-bit value repeated in both halves of the 32-bit word.
 unsigned short pack565(int r, int g, int b) {
     r = clampi(r, 0, 255);

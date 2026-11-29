@@ -64,13 +64,13 @@ int main() {
     unsigned right_score = 0;
 
     
-    rv_soc_draw_rectangle(ST7735_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
+    rv_soc_draw_rectangle(BGR565_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
 
     for (;;) {
         
-        draw_ball(ST7735_BLACK, ball_pos.x, ball_pos.y);
-        draw_paddle(ST7735_BLACK, left_paddle_x, left_paddle_y);
-        draw_paddle(ST7735_BLACK, right_paddle_x, right_paddle_y);
+        draw_ball(BGR565_BLACK, ball_pos.x, ball_pos.y);
+        draw_paddle(BGR565_BLACK, left_paddle_x, left_paddle_y);
+        draw_paddle(BGR565_BLACK, right_paddle_x, right_paddle_y);
 
         
         ai_move(&left_paddle_y, ball_pos.y);
@@ -144,9 +144,9 @@ int main() {
         }
 
         
-        draw_paddle(ST7735_RED, left_paddle_x, left_paddle_y);
-        draw_paddle(ST7735_BLUE, right_paddle_x, right_paddle_y);
-        draw_ball(ST7735_WHITE, ball_pos.x, ball_pos.y);
+        draw_paddle(BGR565_RED, left_paddle_x, left_paddle_y);
+        draw_paddle(BGR565_BLUE, right_paddle_x, right_paddle_y);
+        draw_ball(BGR565_WHITE, ball_pos.x, ball_pos.y);
 
         
         

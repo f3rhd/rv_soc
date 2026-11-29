@@ -28,11 +28,11 @@
 #define C_POWER 'o'
 #define C_EMPTY ' '
 
-#define COLOR_BG     ST7735_BLACK
-#define COLOR_WALL   ST7735_NAVY
-#define COLOR_DOT    ST7735_LIGHTGREY
-#define COLOR_PAC    ST7735_YELLOW
-#define COLOR_SCARED ST7735_BLUE
+#define COLOR_BG     BGR565_BLACK
+#define COLOR_WALL   BGR565_NAVY
+#define COLOR_DOT    BGR565_LIGHTGREY
+#define COLOR_PAC    BGR565_YELLOW
+#define COLOR_SCARED BGR565_BLUE
 
 // ---- maze template (read-only). '#' wall, '.' pellet, 'o' power pellet,
 // ' ' empty. the two blank tiles in row 7 are where ghosts start ----
@@ -60,7 +60,7 @@ static const char MAP_TEMPLATE[MAP_H][MAP_W + 1] = {
 };
 
 static const unsigned GHOST_COLOR[NUM_GHOSTS] = {
-    ST7735_RED, ST7735_PINK, ST7735_CYAN, ST7735_ORANGE
+    BGR565_RED, BGR565_PINK, BGR565_CYAN, BGR565_ORANGE
 };
 
 // direction tables: 0=up 1=left 2=down 3=right (also the tie-break order)
@@ -159,12 +159,12 @@ void draw_ghost(int i) {
         color = COLOR_SCARED;
         // blink white near the end so the player knows it's about to wear off
         if (g_fright <= FLASH_TICKS && (g_tick & 1))
-            color = ST7735_WHITE;
+            color = BGR565_WHITE;
     }
 
     rv_soc_draw_rectangle(color, px + 1, py + 1, 6, 6);
-    rv_soc_draw_pixel(ST7735_WHITE, px + 2, py + 2);
-    rv_soc_draw_pixel(ST7735_WHITE, px + 5, py + 2);
+    rv_soc_draw_pixel(BGR565_WHITE, px + 2, py + 2);
+    rv_soc_draw_pixel(BGR565_WHITE, px + 5, py + 2);
 }
 
 // ---- setup ----
@@ -451,7 +451,7 @@ void start_level(void) {
 void game_over_flash(void) {
     int i;
     for (i = 0; i < 4; i++) {
-        rv_soc_draw_rectangle(ST7735_RED, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
+        rv_soc_draw_rectangle(BGR565_RED, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
         delay(250, SYSTEM_HZ);
         rv_soc_draw_rectangle(COLOR_BG, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
         delay(250, SYSTEM_HZ);

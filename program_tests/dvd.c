@@ -20,50 +20,50 @@ __attribute__((optimize("O0"))) void
 change_color_on_collision(unsigned* dvd_color, int current_index) {
     switch (current_index) {
     case 0:
-        *dvd_color = ST7735_RED;
+        *dvd_color = BGR565_RED;
         break;
     case 1:
-        *dvd_color = ST7735_RED;
+        *dvd_color = BGR565_RED;
         break;
     case 2:
-        *dvd_color = ST7735_GREEN;
+        *dvd_color = BGR565_GREEN;
         break;
     case 3:
-        *dvd_color = ST7735_BLUE;
+        *dvd_color = BGR565_BLUE;
         break;
     case 4:
-        *dvd_color = ST7735_CYAN;
+        *dvd_color = BGR565_CYAN;
         break;
     case 5:
-        *dvd_color = ST7735_MAGENTA;
+        *dvd_color = BGR565_MAGENTA;
         break;
     case 6:
-        *dvd_color = ST7735_YELLOW;
+        *dvd_color = BGR565_YELLOW;
         break;
     case 7:
-        *dvd_color = ST7735_ORANGE;
+        *dvd_color = BGR565_ORANGE;
         break;
     case 8:
-        *dvd_color = ST7735_PINK;
+        *dvd_color = BGR565_PINK;
         break;
     default:
-        *dvd_color = ST7735_BLACK;
+        *dvd_color = BGR565_BLACK;
     }
 }
 int main() {
     vec2 pos = {SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2};
     vec2 vel = {2, 2};
 
-    rv_soc_draw_rectangle(ST7735_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
+    rv_soc_draw_rectangle(BGR565_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
 
-    unsigned current_color = ST7735_MAROON;
+    unsigned current_color = BGR565_MAROON;
     int color_index = 0;
     int had_collision = 0;
     int collision_counter = 0;
     while (1) {
         had_collision = 0;
         rv_soc_draw_rectangle(
-            ST7735_BLACK,
+            BGR565_BLACK,
             pos.x,
             pos.y,
             SQUARE_HEIGHT,

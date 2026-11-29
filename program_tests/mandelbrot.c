@@ -27,14 +27,14 @@ void draw_cell(int gx, int gy, unsigned color) {
 }
 
 static const unsigned PALETTE[8] = {
-    ST7735_BLUE,
-    ST7735_CYAN,
-    ST7735_GREEN,
-    ST7735_YELLOW,
-    ST7735_RED,
-    ST7735_MAGENTA,
-    ST7735_WHITE,
-    ST7735_BLACK
+    BGR565_BLUE,
+    BGR565_CYAN,
+    BGR565_GREEN,
+    BGR565_YELLOW,
+    BGR565_RED,
+    BGR565_MAGENTA,
+    BGR565_WHITE,
+    BGR565_BLACK
 };
 #define PALETTE_SIZE 8
 
@@ -67,7 +67,7 @@ void render(float view_cx, float view_cy, float view_width) {
             float cim = view_cy + (GRID_H / 2 - py) * step;
 
             int iter = mandel_iter(cre, cim);
-            unsigned color = (iter >= MAX_ITER) ? ST7735_BLACK
+            unsigned color = (iter >= MAX_ITER) ? BGR565_BLACK
                                                 : PALETTE[iter % PALETTE_SIZE];
 
             draw_cell(px, py, color);

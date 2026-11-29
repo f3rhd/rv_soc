@@ -86,7 +86,7 @@ DMEM_BASE=0x00000000
 # KB of DMEM carved out at the bottom for globals/statics
 # (.rodata + .data + .sdata + .bss + .sbss). The rest of DMEM,
 # from the top down, is stack.
-STATIC_RESERVE_KB=4
+STATIC_RESERVE_KB=32
 
 IMEM_SIZE=$((IMEM_DEPTH * IMEM_UNIT))
 DMEM_SIZE=$((DMEM_DEPTH * IMEM_UNIT * DMEM_MULT))

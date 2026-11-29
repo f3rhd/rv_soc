@@ -15,12 +15,12 @@
 #define WALL_W 8
 #define ALL_WALLS (WALL_N | WALL_E | WALL_S | WALL_W)
 
-#define COLOR_WALL      ST7735_BLACK
-#define COLOR_PATH      ST7735_WHITE
-#define COLOR_VISITING  ST7735_YELLOW
-#define COLOR_SOLUTION  ST7735_RED
-#define COLOR_START     ST7735_GREEN
-#define COLOR_END       ST7735_BLUE
+#define COLOR_WALL      BGR565_BLACK
+#define COLOR_PATH      BGR565_WHITE
+#define COLOR_VISITING  BGR565_YELLOW
+#define COLOR_SOLUTION  BGR565_RED
+#define COLOR_START     BGR565_GREEN
+#define COLOR_END       BGR565_BLUE
 
 typedef struct {
     signed x;
@@ -204,7 +204,7 @@ int main() {
     unsigned seed = 0xBEEFu; 
     unsigned char maze[MAZE_H][MAZE_W]; 
 
-    rv_soc_draw_rectangle(ST7735_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
+    rv_soc_draw_rectangle(BGR565_BLACK, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
 
         generate_maze(maze, &seed);
         delay(200000); 

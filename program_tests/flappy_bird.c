@@ -33,13 +33,13 @@
 #define FLAP_VEL  (-4.6f)   // peak rise = v^2 / (2g), about 21px
 #define MAX_FALL  6.5f
 
-#define COLOR_SKY         ST7735_CYAN
-#define COLOR_PIPE        ST7735_GREEN
-#define COLOR_GROUND      ST7735_ORANGE
-#define COLOR_GROUND_TOP  ST7735_DARKGREEN
-#define COLOR_BIRD        ST7735_YELLOW
-#define COLOR_BEAK        ST7735_ORANGE
-#define COLOR_EYE         ST7735_WHITE
+#define COLOR_SKY         BGR565_CYAN
+#define COLOR_PIPE        BGR565_GREEN
+#define COLOR_GROUND      BGR565_ORANGE
+#define COLOR_GROUND_TOP  BGR565_DARKGREEN
+#define COLOR_BIRD        BGR565_YELLOW
+#define COLOR_BEAK        BGR565_ORANGE
+#define COLOR_EYE         BGR565_WHITE
 
 // ---- game state (static, tiny) ----
 static int   g_pipe_x[NUM_PIPES];
@@ -305,7 +305,7 @@ int main() {
         }
 
         // death: white flash, repaint the frozen scene, wait to retry
-        fill_rect(ST7735_WHITE, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
+        fill_rect(BGR565_WHITE, 0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
         delay(90, SYSTEM_HZ);
         draw_scene();
         delay(500, SYSTEM_HZ);    // short lockout so a panic-tap doesn't instantly restart

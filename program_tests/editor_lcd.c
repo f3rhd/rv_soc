@@ -20,8 +20,8 @@
 #define BUF_SIZE  4096
 #define TAB_WIDTH 4
 
-#define COLOR_FG ST7735_WHITE
-#define COLOR_BG ST7735_BLACK
+#define COLOR_FG BGR565_WHITE
+#define COLOR_BG BGR565_BLACK
 
 // escape-sequence parser states (arrow keys etc. arrive as ESC [ A ...)
 #define ESC_NONE    0
