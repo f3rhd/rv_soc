@@ -1,4 +1,9 @@
-#include "../include/system.h"
+/*
+ * SPDX-FileCopyrightText: 2026 f3rhd
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+#include "../include/time.h"
 void delay(unsigned long ms, unsigned long system_hz) {
     volatile unsigned int* system_counter_low_addr  = (volatile unsigned int*)0xF0000080;
     volatile unsigned int* system_counter_high_addr = (volatile unsigned int*)0xF0000100;

@@ -1,3 +1,8 @@
+/*
+ * SPDX-FileCopyrightText: 2026 f3rhd
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
 #include "../include/serial.h"
 #define UART_WRITE_ADDR 0xF0000200
 #define UART_READ_ADDR 0xF0000400
