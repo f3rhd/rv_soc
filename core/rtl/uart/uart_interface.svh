@@ -1,3 +1,8 @@
+/*
+ * SPDX-FileCopyrightText: 2026 f3rhd
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
 `ifndef UART_INTERFACE_SVH
 `define UART_INTERFACE_SVH 
 interface uart_if;
