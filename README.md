@@ -143,9 +143,10 @@ The [`libc-baremetal/`](libc-baremetal/) directory provides a lightweight, depen
 | Header | Purpose |
 |---|---|
 | `graphics.h` | GPU command wrappers for issuing drawing calls (triangles, shapes, and other draw commands) to the graphics pipeline |
-| `system.h` |System timing functions calibrated for the core CPU clock speed |
+| `time.h` |System timing functions calibrated for the core CPU clock speed |
 | `led.h` | Driver interface for the seven-segment and external LED peripherals |
 | `pin.h` | GPIO pin configuration and read/write access |
+| `serial.h` | Header file containing functions and settings for sending and receiving data over UART|
 
 Every program in [`program_tests/`](#bare-metal-software-suite) is built against this library, so it's the first place to look when writing a new bare-metal application.
 

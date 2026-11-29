@@ -1,6 +1,6 @@
 #include "../libc-baremetal/include/serial.h"
 #include "../libc-baremetal/include/led.h"
-#include "../libc-baremetal/include/system.h"
+#include "../libc-baremetal/include/time.h"
 
 #define SYSTEM_HZ 100'000'000UL
 

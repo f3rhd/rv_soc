@@ -2,7 +2,7 @@
 #include "../libc-baremetal/include/serial.h"
 #include "../libc-baremetal/include/pin.h"
 #include "../libc-baremetal/include/graphics.h"
-#include "../libc-baremetal/include/system.h"
+#include "../libc-baremetal/include/time.h"
 
 // TODO: set this to your core's actual clock frequency in Hz
 #define SYSTEM_HZ 50000000UL
